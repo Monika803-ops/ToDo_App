@@ -134,14 +134,15 @@ The frontend will run on `http://localhost:3000` and backend on `http://localhos
 
 ## **Screenshots**
 
-**Signup Page**
-![Signup Page](link-to-screenshot)
+**Signup Page**  
+![Signup Page](images/Signup.png)
 
-**Login Page**
-![Login Page](link-to-screenshot)
+**Login Page**  
+![Login Page](images/Login.png)
 
-**Dashboard**
-![Dashboard](link-to-screenshot)
+**Dashboard**  
+![Dashboard](images/Dashboard.png)
+
 
 ---
 
